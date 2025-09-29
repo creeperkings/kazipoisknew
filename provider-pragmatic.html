@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pragmatic Play — Kazipoisk</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">Kazipoisk 🎰</a>
+  <nav id="nav-links"></nav>
+  <button class="burger" id="burger">☰</button>
+</header>
+
+<main>
+  <section class="hero provider-hero">
+    <img src="https://playgrounddiveshop.com/wp-content/uploads/2025/03/unnamed.png" class="detail-img" alt="Pragmatic Play">
+    <h1>Pragmatic Play</h1>
+  </section>
+
+  <section class="comments">
+    <h2>💬 Reviews</h2>
+
+    <form class="comment-form">
+      <div class="stars-input" data-stars="0">
+        <span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span>
+      </div>
+      <textarea id="comment-input" placeholder="Write your review..."></textarea>
+      <button type="button" class="btn" onclick="submitProviderReview('pragmatic')">Submit</button>
+    </form>
+
+    <div id="avg-rating" class="avg-rating"></div>
+    <ul id="comments-list"></ul>
+  </section>
+</main>
+
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    renderComments('pragmatic');
+    renderAvg('pragmatic');
+    initStarsInput(); // из script.js
+  });
+</script>
+</body>
+</html>

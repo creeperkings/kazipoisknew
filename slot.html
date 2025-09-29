@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slot — Kazipoisk</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">Kazipoisk 🎰</a>
+  <nav id="nav-links"></nav>
+  <button class="burger" id="burger">☰</button>
+</header>
+
+<main>
+  <section class="hero" id="slot-details"></section>
+
+  <section class="comments">
+    <h2>💬 Reviews</h2>
+    <div id="avg-rating" class="avg-rating"></div>
+    <form class="comment-form">
+      <div class="stars-input" data-target="slot"></div>
+      <textarea placeholder="Add your comment..." id="comment-input"></textarea>
+      <button type="button" class="btn" id="comment-btn">Send</button>
+    </form>
+    <ul id="comments-list"></ul>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kazipoisk 🎰</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <style>
+    
+    .banner-img {
+      display: block;
+      margin: 0 auto 20px auto;
+      max-width: 400px;   
+      height: auto;      
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,.4);
+    }
+    @media (max-width: 480px) {
+      .banner-img {
+        max-width: 280px; 
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">Kazipoisk 🎰</a>
+  <nav id="nav-links"></nav>
+  <button class="burger" id="burger">☰</button>
+</header>
+
+<main>
+  <section class="hero hero-banner">
+ 
+    <img src="https://ltdfoto.ru/images/2025/09/28/imagef950c4235cb76a89.png" 
+         alt="Kazipoisk" 
+         class="banner-img" />
+    <h1>📊 Tops & Stats</h1>
+    <p>No fake descriptions — just facts, ratings and votes.</p>
+  </section>
+
+  <section class="cards-grid">
+    <a class="card" href="slots.html"><h2>🔥 Slots</h2><p>Popular picks</p></a>
+    <a class="card" href="casinos.html"><h2>🏆 Casinos</h2><p>Reputation & votes</p></a>
+    <a class="card" href="providers.html"><h2>🎲 Providers</h2><p>Studios list</p></a>
+    <a class="card" href="polls.html"><h2>🗳️ Polls</h2><p>Monthly votes</p></a>
+    <a class="card" href="ratings.html"><h2>⭐ Best Slot</h2><p>Rate with stars</p></a>
+  </section>
+
+  <section class="top-month">
+    <h2>🏆 Top of this month</h2>
+    <div id="winners" class="cards-grid"></div>
+  </section>
+</main>
+
+<footer><p>© 2025 Kazipoisk</p></footer>
+</body>
+</html>
